@@ -1,0 +1,11 @@
+{
+  "name": "Animeko",
+  "identifier": "com.github.open-ani.animeko.source",
+  "website": "https://github.com/open-ani/animeko",
+  "subtitle": "Animeko AltStore Source.",
+  "description": "This is the AltStore Source for Animeko.",
+  "tintColor": "#0784FC",
+  "iconURL": "https://raw.githubusercontent.com/open-ani/animeko/refs/heads/main/app/ios/Animeko/Assets.xcassets/AppIcon.appiconset/256.png",
+  "apps": [],
+  "news": []
+}
